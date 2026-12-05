@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DAILYSLAY</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>DAILYSLAY</h1>
+  <div><select id="mo" aria-label="Month"></select> <select id="yr" aria-label="Year"></select></div>
+</header>
+<main>
+  <section class="card arena">
+    <h2>You vs you</h2>
+    <div class="hb me"><span>You</span><u><b id="vn"></b></u><em id="vnp"></em></div>
+    <div class="hb"><span>Past you</span><u><b id="vp"></b></u><em id="vpp"></em></div>
+    <p id="vd" class="note"></p>
+    <div class="badge"><b id="bn"></b><span id="bs"></span></div>
+    <div id="lad" class="lad"></div>
+    <blockquote id="qt"></blockquote>
+    <button id="nq">New quote</button>
+  </section>
+  <section id="stats" class="stats"></section>
+  <div class="cols">
+    <aside>
+      <section class="card">
+        <h2>Monthly sculpture</h2>
+        <canvas id="sm" width="280" height="280"></canvas>
+        <p id="mt" class="note"></p>
+        <label>Monthly goal (% of all check-ins)<input type="number" id="gm" min="10" max="100"></label>
+        <label>Word to carve<input id="tm" maxlength="12"></label>
+        <label>Or your own image<input type="file" id="im" accept="image/*"></label>
+      </section>
+      <section class="card">
+        <h2>Weekly habits</h2>
+        <div class="wk"><button id="pw" aria-label="Previous week">‹</button><b id="wl"></b><button id="nw" aria-label="Next week">›</button></div>
+        <ul id="wlist"></ul>
+        <form class="add" data-add="w"><input placeholder="New weekly habit" required><button>Add</button></form>
+        <h2 class="gap">Weekly sculpture</h2>
+        <canvas id="sw" width="180" height="180"></canvas>
+        <p id="wt" class="note"></p>
+        <label>Weekly goal (% of weekly habits)<input type="number" id="gw" min="10" max="100"></label>
+        <label>Word to carve<input id="tw" maxlength="12"></label>
+        <label>Or your own image<input type="file" id="iw" accept="image/*"></label>
+      </section>
+    </aside>
+    <div class="main">
+      <section class="card">
+        <h2>Monthly habits</h2>
+        <div id="grid" class="scroll"></div>
+        <form class="add" data-add="h"><input placeholder="New monthly habit" required><button>Add</button></form>
+      </section>
+      <section class="card">
+        <h2>Progress</h2>
+        <div id="bars" class="bars"></div>
+        <div id="hb"></div>
+      </section>
+      <section class="card">
+        <h2>Monthly report</h2>
+        <div id="rep"></div>
+        <button id="dl">Download report</button>
+      </section>
+      <section class="card">
+        <h2>Reminders</h2>
+        <p class="note l">Reminders fire while this page is open. Leave a message blank to get a random push.</p>
+        <div id="rems"></div>
+        <button id="ar">Add reminder</button> <button id="en">Allow notifications</button> <button id="tn">Test</button>
+        <p id="ns" class="note l"></p>
+        <label>Your own quotes, one per line<textarea id="uq" rows="3"></textarea></label>
+      </section>
+    </div>
+  </div>
+</main>
+<div id="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
